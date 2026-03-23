@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matheus Uchoa | Portfolio</title>
+  <meta name="description" content="Portfolio pessoal com informacoes sobre mim, formação, projetos e contato.">
+
+  <meta property="og:title" content="Matheus Uchoa | Portfolio">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta property="og:image:alt" content="Capa do portfolio pessoal">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#f5f1eb">
+</head>
+
+<body class="theme-light">
+  <a class="skip-link" href="#sobre">Pular para o conteudo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#sobre">Matheus Uchoa</a>
+
+      <!-- Botao do menu em telas menores -->
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navegacao principal">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <!-- Alternancia de tema claro/escuro -->
+      <button class="theme-toggle" type="button" aria-pressed="false">
+        Tema escuro
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Secao de apresentacao -->
+    <section id="sobre" class="section hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Portfolio pessoal</p>
+          <h1>Ola, eu sou Matheus Uchoa.</h1>
+          <p class="lead">
+            Desenvolvedor focado em back-end, com interesse em ciberseguranca e DevOps.
+            Gosto de criar APIs confiaveis, automatizar rotinas e evoluir sistemas com
+            boas praticas de engenharia.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#portfolio">Ver projetos</a>
+            <a class="button ghost" href="#contato">Fale comigo</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Resumo rapido</h2>
+          <ul class="summary-list">
+            <li><strong>Área:</strong> Back-end, Fullstack</li>
+            <li><strong>Foco:</strong> APIs, bancos de dados, integracoes</li>
+            <li><strong>Interesses:</strong> ciberseguranca e DevOps</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao de formacao academica -->
+    <section id="formacao" class="section">
+      <div class="container">
+        <h2>Formação</h2>
+        <div class="grid two-cols">
+          <article class="card">
+            <h3>Analise e Desenvolvimento de Sistemas</h3>
+            <p class="muted">2025 - Atual</p>
+            <p>
+              Estudos focados em programacao web, bancos de dados e engenharia de software.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Experiencia profissional</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Desenvolvedor Fullstack - AZ Tecnologia em Gestao</strong>
+                (10/2024 - atual)
+                Desenvolvimento de sistemas web com Java, Spring Boot, PostgreSQL e AngularJS.
+                Implementacao de APIs REST, relatorios automatizados e suporte nivel 3.
+              </li>
+              <li>
+                <strong>Desenvolvedor Fullstack - TCE-TO</strong>
+                (04/2023 - 10/2024)
+                Desenvolvimento do SICAP-LCO com PHP, SQL Server e ExtJS.
+                Criacao de modulos publicos, dashboards e manutencao de codigo.
+              </li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Tecnologias</h3>
+            <ul class="clean-list">
+              <li><strong>Back-end:</strong> Java (Spring Boot, Quarkus), PHP (Laravel), SQL (PostgreSQL, MySQL, SQL Server)</li>
+              <li><strong>Front-end:</strong> Angular/AngularJS, ExtJS, JavaScript, HTML, CSS, Bootstrap</li>
+              <li><strong>Ferramentas:</strong> Git, Docker, Scrum, Metabase, Liquibase, Sonar, IA</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Idiomas</h3>
+            <ul class="clean-list">
+              <li>Portugues: nativo</li>
+              <li>Ingles: avancado</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao de projetos -->
+    <section id="portfolio" class="section section-accent">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <div class="grid three-cols">
+          <article class="card">
+            <h3>Site Institucional ITCAT</h3>
+            <p>
+              Site institucional para ITCAT um instuto de controle de anomalias.
+            </p>
+            <a class="text-link" href="https://github.com/Matheus-Uchoa/Projeto-Site-Unitins" target="_blank" rel="noopener noreferrer">
+              Ver repositorio
+            </a>
+          </article>
+          <article class="card">
+            <h3>App Gerenciamento de Treinos para Academias</h3>
+            <p>
+              Aplicativo em flutter desenvolvido para fins acadêmicos.
+            </p>
+            <a class="text-link" href="https://github.com/Matheus-Uchoa/App-Gerenciamento-de-Peso-ProjetoIntegrador" target="_blank" rel="noopener noreferrer">
+              Ver repositorio
+            </a>
+          </article>
+          <article class="card">
+            <h3>Sistema de Gestão de Produtos e Materia prima</h3>
+            <p>
+              Sistema Fullstack para gestão de produtos e matéria prima.
+            </p>
+            <a class="text-link" href="https://github.com/Matheus-Uchoa/Teste-Projedata" target="_blank" rel="noopener noreferrer">
+              Ver repositorio
+            </a>
+          </article>
+        </div>
+        <div class="portfolio-cta">
+          <a class="button" href="https://github.com/Matheus-Uchoa?tab=repositories" target="_blank" rel="noopener noreferrer">
+            Ver todos os meus projetos
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao de contato com validacao obrigatoria -->
+    <section id="contato" class="section">
+      <div class="container">
+        <h2>Contato</h2>
+        <p class="lead">
+          Preencha o formulario abaixo e retornarei assim que possivel.
+        </p>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Nome</label>
+            <input id="name" name="name" type="text" placeholder="Seu nome completo" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="voce@dominio.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+          </div>
+          <button class="button" type="submit">Enviar mensagem</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>2026 - Portfolio pessoal de Matheus Uchoa.</p>
+      <a class="text-link" href="#sobre">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
